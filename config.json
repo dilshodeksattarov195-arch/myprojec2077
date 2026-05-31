@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "metricsponnect",
+        "uuid": 19424104,
+        "checksum": "6a4mrd"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
